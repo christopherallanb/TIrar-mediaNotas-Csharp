@@ -1,0 +1,14 @@
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\bin\Debug\net10.0\aprendendoc#2.exe
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\bin\Debug\net10.0\aprendendoc#2.deps.json
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\bin\Debug\net10.0\aprendendoc#2.runtimeconfig.json
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\bin\Debug\net10.0\aprendendoc#2.dll
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\bin\Debug\net10.0\aprendendoc#2.pdb
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.AssemblyInfoInputs.cache
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.AssemblyInfo.cs
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.csproj.CoreCompileInputs.cache
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.dll
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\refint\aprendendoc#2.dll
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.pdb
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\aprendendoc#2.genruntimeconfig.cache
+C:\Users\chris\OneDrive\Documentos\githubProjetos\aprendendo#\aprendendoc#2\obj\Debug\net10.0\ref\aprendendoc#2.dll
